@@ -2,12 +2,36 @@
 
 An NFT and token auction system with precise timing, anti-sniping protection, and reserve prices, built with **Clarity 4**.
 
+## ✅ Project Status
+
+✅ **Clarity 4 compatible** (Epoch 3.3)
+✅ **All tests passing** (8 comprehensive test cases)
+✅ **Deployed and verified on testnet**
+✅ **Event logging** for monitoring (5 event types)
+✅ **Best practices .gitignore**
+✅ **Comprehensive documentation**
+
+## 🚀 Testnet Deployment
+
+**Contract Address:** `ST384CVPNDTYA0E92TKJZQTYXQHNZSWGCAH0ER64E.time-auction`
+
+**Transaction ID:** `0xd722f1f5bb56d792ca172a2beb864ad7da9c4a2f1ad572fcaff3521b4acdd4e3`
+
+**Block Height:** 3,701,471
+
+**Network:** Stacks Testnet
+
+**Explorer Links:**
+- [View Transaction](https://explorer.hiro.so/txid/0xd722f1f5bb56d792ca172a2beb864ad7da9c4a2f1ad572fcaff3521b4acdd4e3?chain=testnet)
+- [View Contract](https://explorer.hiro.so/address/ST384CVPNDTYA0E92TKJZQTYXQHNZSWGCAH0ER64E?chain=testnet)
+
 ## 🎯 Clarity 4 Features Used
 
 | Feature | Usage |
 |---------|-------|
 | `stacks-block-time` | Precise auction start/end timing |
 | `to-ascii?` | Generate human-readable bid receipts |
+| `print` | Event logging (5 event types) |
 
 ## 🏗️ Architecture
 
